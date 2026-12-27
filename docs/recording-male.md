@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 707 recorded so far.
+For a man: these are the forms a man says. 0 of 722 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -892,3 +892,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fcd45c1d88` | gezellig | khuh-ZEL-uhkh | example for -ig: cosy |  |
 | `fb97991fe0` | biertje | BEER-tyuh | name of -tje (letter) |  |
 | `11855db3fc` | beetje | BAY-tyuh | example for -tje: a little bit |  |
+
+## Short texts
+
+| File name | Dutch | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `da9f5425ab` | vandaag gesloten | vahn-DAAKH khuh-SLOH-tuh | Signs in town: Closed today |  |
+| `311a8c2f0d` | uitgang | UYT-khahng | Signs in town: Exit |  |
+| `ea092410a2` | toilet | twah-LET | Signs in town: Toilet |  |
+| `d2d30830f7` | apotheek | aa-poh-TAYK | Signs in town: Pharmacy |  |
+| `c4e902d0e3` | hoi! sorry, ik ben laat. | hoy! SOR-ee, ik ben laat. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `4266831eec` | het regent heel hard. | hut RAY-khuhnt hayl hahrt. | A friend who's late: It's raining a lot. |  |
+| `8d87b97e87` | ik zit in de bus. | ik zit in duh buhs. | A friend who's late: I'm on the bus. |  |
+| `a6555bed49` | over tien minuten ben ik in het café. | OH-vuhr teen mee-NEW-tuh ben ik in hut KAA-fay. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `b300d6b2c9` | ik heb heel veel honger! tot zo! | ik hep hayl vayl HONG-uhr! tot zoh! | A friend who's late: I'm very hungry! See you soon! |  |
+| `38ff2fbf5d` | op een dag ging Sanne naar de markt. | op uhn dahkh khing SAHN-uh naar duh mahrkt. | The lost wallet: One day Sanne went to the market. |  |
+| `e2f213fba6` | plotseling zei ze: "waar is mijn portemonnee?" | PLOT-suh-ling zey zuh: "waar is meyn por-tuh-mo-NAY?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `4030f2600b` | ze was heel ongerust. | zuh wahs hayl ONG-uh-ruhst. | The lost wallet: She was very worried. |  |
+| `ea48f9c8cd` | een man zei: "is dit uw portemonnee?" | uhn mahn zey: "is dit ew por-tuh-mo-NAY?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4bc62f5efc` | "ja! dank u wel!" zei Sanne. | "yaa! dahnk ew wel!" zey SAHN-uh. | The lost wallet: “Yes! Thank you!” said Sanne. |  |
+| `eb5f43ace0` | uiteindelijk was ze blij. "God zij dank!" | UY-teyn-duh-luhk wahs zuh bley. "khot zey dahnk!" | The lost wallet: In the end she was happy. “Thank God!” |  |

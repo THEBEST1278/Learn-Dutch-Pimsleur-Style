@@ -593,3 +593,25 @@ return {
   "één": L("one", ["one", "a"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "uitgang": { en: "exit", match: ["exit"] },
+  "Anna": { en: "Anna (a name)", match: ["anna"] },
+  "café": { en: "a café, a bar", match: ["café"] },
+  "eieren": { en: "eggs", match: ["eggs"] },
+  "kilo": { en: "a kilo", match: ["a kilo"] },
+  "tomaten": { en: "tomatoes", match: ["tomatoes"] },
+  "koop": { en: "buy!", match: ["buy"] },
+  "keer": { en: "a time (eerste keer: first time)", match: ["time"] },
+  "hotel": { en: "a hotel", match: ["hotel"] },
+  "schat": { en: "treasure; darling, dear", match: ["dear"] },
+  "zegt": { en: "(he, she) says", match: ["says"] },
+  "drink": { en: "drink!", match: ["drink"] },
+  "ging": { en: "went", match: ["went"] },
+  "Sanne": { en: "Sanne (a name)", match: ["sanne"] },
+  "zei": { en: "said", match: ["said"] },
+  "ze": { en: "she", match: ["she"] },
+  "ongerust": { en: "worried", match: ["worried"] },
+  "uiteindelijk": { en: "in the end", match: ["in the end"] },
+});
